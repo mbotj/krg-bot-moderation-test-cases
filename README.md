@@ -25,6 +25,19 @@
 
 表格不会连接 Telegram。A02 需人工确认投递，务必核对目标群，演练内容不要包含真实用户资料。
 
+## 防广告规则对照测试示例
+
+准备两个只含测试成员的群，甲群开规则，乙群保持原样。选同一个普通成员账号，先通过入群验证，再分别发送测试文本。
+
+| 文本 | 甲群预期 | 乙群预期 |
+| --- | --- | --- |
+| 规则中的专用测试词 | 执行已选动作 | 保留 |
+| 不含测试词的日常问候 | 保留 | 保留 |
+
+两个群都拦截时先检查规则适用范围。只有甲群连问候也拦截时，每次只停用一条测试规则并重试，以便找出误删来源。
+
+[打开 KRG BOT 群管机器人上线自查](https://krgbot.com/bots/community/guide#self-check)
+
 ## 结合 KRG BOT 操作指南复核
 
 [测试入群验证](https://krgbot.com/bots/community/guide#join-verification)　·　[检查群规则](https://krgbot.com/bots/community/guide#group-rule-check)　·　[核实管理操作](https://krgbot.com/bots/community/guide#moderation)
